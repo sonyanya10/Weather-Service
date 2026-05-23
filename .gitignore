@@ -1,2 +1,6 @@
 .vs/
 Debug/
+pugiconfig.hpp
+pugixml.cpp
+weather.json
+json.hpp
